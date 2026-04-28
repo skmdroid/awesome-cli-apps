@@ -212,6 +212,7 @@ Expose a service running on localhost to the public web for testing and sharing.
 - [mobicon-cli](https://github.com/SamVerschueren/mobicon-cli) - Mobile app icon generator.
 - [mobisplash-cli](https://github.com/SamVerschueren/mobisplash-cli) - Mobile app splash screen generator.
 - [deviceframe](https://github.com/c0bra/deviceframe) - Put device frames around your mobile/web/progressive app screenshots.
+- [ShellPilot](https://play.google.com/store/apps/details?id=com.cosmovex.shellpilot) -  (Android, free)
 
 ### Database
 
